@@ -1,71 +1,42 @@
-# Mini-Turbojet Engine — Hardware Build (In Progress)
+# Hi, I'm Andres Oyuela 👋
 
-> Propane-fueled gas-turbine engine built from a Garrett T2/T3 turbocharger core, with a LabVIEW-instrumented test stand logging thrust, EGT, N1 RPM, and fuel flow. Combustor design validated in ANSYS Fluent; structural margin checked in ANSYS Mechanical.
+**Aerospace Engineering Graduate · UCF · GPA 3.89**
+Propulsion · Thermofluids · CFD · Gas Turbine Commissioning
 
-**Status:** Design phase (Q3 2026) · Target completion Dec 2026.
+📍 Orlando, FL  ·  ✉️ andres@oyuela.co  ·  🔗 [linkedin.com/in/afoyuela](https://linkedin.com/in/afoyuela)
 
-## Project goals
+---
 
-- Design a propane combustor that delivers stable ignition and run-up to self-sustaining operation on a Garrett T-class turbocharger core
-- Build an instrumented test stand capable of resolving:
-  - **Thrust** (force transducer or strain-gauge load cell)
-  - **EGT** (K-type thermocouple downstream of turbine)
-  - **N1 RPM** (Hall-effect sensor on compressor)
-  - **Fuel flow** (calibrated needle valve + flow meter)
-- Validate combustor design via ANSYS Fluent CFD (combustion + turbulent flow)
-- Validate structural integrity of combustor flame tube and engine mount via ANSYS Mechanical
-- Acquire and post-process all test data through a LabVIEW DAQ system
-- Document the build end-to-end for public reference
+## About
 
-## Build plan
+I'm an aerospace engineer focused on **propulsion and thermofluids**, currently doing gas turbine commissioning work at **Siemens Energy**. My senior design capstone designed and experimentally tested an **ammonia cracking reactor** for hydrogen-enriched sustainable aviation fuel — work submitted as a co-authored paper to **SoAE 2026**.
 
-| Phase | Date Range | Deliverable |
-|---|---|---|
-| Design + CAD | Aug 2026 | SolidWorks assembly, BoM, ANSYS combustor CFD |
-| Procurement | Sep 2026 | Turbo, fuel system, instrumentation arrives |
-| Assembly | Oct 2026 | Engine + test stand integrated |
-| Cold flow + ignition | Nov 2026 | First successful runs, instrumentation calibrated |
-| Performance test | Dec 2026 | Full-power runs, data logged, video captured |
+I work across the full propulsion stack: cycle analysis in MATLAB and Python, 3D CAD in SolidWorks (CSWP) and Siemens NX (Certified), and CFD/FEA in ANSYS Fluent and ANSYS Mechanical.
 
-## Bill of Materials (planned)
+## Featured Projects
 
-| Item | Source | Estimated Cost |
-|---|---|---|
-| Garrett T2/T3 turbocharger core | eBay (used) | $80–$200 |
-| Propane regulator + needle valve | McMaster-Carr | $80 |
-| Stainless steel flame tube | McMaster-Carr (304 SS tubing) | $60 |
-| K-type thermocouples + amplifier | Digi-Key / Amazon | $40 |
-| Hall-effect RPM sensor | Digi-Key | $20 |
-| Load cell + amplifier | Amazon | $60 |
-| LabVIEW DAQ (NI USB-6008 or compatible) | NI student price | $165 |
-| Fuel-flow meter (low flow) | Omega / eBay | $80 |
-| Frame, fasteners, miscellaneous | McMaster-Carr | $150 |
-| Propane tank + safety gear | Local | $100 |
-| Contingency (20%) |  | $200 |
-| **Total** |  | **~$1,200** |
+### 🔥 [Ammonia Cracking Reactor — Senior Design Capstone](../01-ammonia-cracking-reactor)
+6-member UCF capstone team. Annular shell-and-tube reactor wrapped around a LEAP-1B-class combustor. **~1.72 MW heat transfer at ~92% thermal effectiveness · ~60% NH₃ conversion (2× project target).** Paper submitted to SoAE 2026.
 
-## Safety
+### ⚙️ [Turbojet Cycle Analyzer (Python)](../02-turbojet-cycle-analyzer)
+Open-source Brayton-cycle analyzer for ideal and non-ideal turbojets. Computes thrust, TSFC, specific thrust, and component-level state points across the flight envelope. Built for design-space exploration on engines in the J85/LEAP class.
 
-This project involves combustion at high temperatures and rotating components at very high RPM. Build will follow established hobbyist gas-turbine safety practices:
+### 💨 [CFD Benchmarks](../03-cfd-benchmarks)
+OpenFOAM and ANSYS Fluent reproductions of canonical aerospace CFD test cases (NASA Common Research Model, Sajben transonic diffuser). Convergence studies, mesh sensitivity, and comparison against published data.
 
-- All instrumentation runs from a safe blast distance
-- Engine mounted to a steel test stand bolted to a concrete pad
-- Containment shield in line with rotating components
-- Fire extinguishers (Class B + dry chemical) on site
-- Emergency fuel shutoff accessible without approaching the engine
-- All runs in an open outdoor area with no people downstream of exhaust
+### 🚀 [Mini-Turbojet Build (In Progress)](../04-mini-turbojet-build)
+Propane-fueled gas turbine built from a Garrett turbocharger core, with a LabVIEW-instrumented test stand logging thrust, EGT, N1 RPM, and fuel flow. Combustor design validated in ANSYS Fluent; structural margin checked in ANSYS Mechanical.
 
-## References
+## Skills
 
-- Mattingly, *Elements of Propulsion: Gas Turbines and Rockets* (AIAA, 2nd ed.)
-- Saravanamuttoo, *Gas Turbine Theory*
-- Integza (YouTube): hobbyist gas-turbine design references
-- RC Groups forum, turbine engines section: build-thread case studies
+**Programming:** MATLAB · Python · C · LabVIEW
+**CAD & Simulation:** SolidWorks (Certified CSWP) · Siemens NX (Certified) · ANSYS Fluent · ANSYS Mechanical · XFLR5 · OpenRocket
+**Engineering:** CFD · Aerodynamics · Propulsion · Thermofluids · Structural Analysis · Mechanical Design · Systems Engineering
 
-## Tools
+## Publications
 
-SolidWorks · ANSYS Fluent · ANSYS Mechanical · LabVIEW · Excel (for post-test data reduction)
+- **A. F. Oyuela** *et al.*, "Ammonia Cracking Reactor for Hydrogen-Enriched Sustainable Aviation Fuel Applications," *Submitted to SoAE 2026.*
 
-## License
+## Contact
 
-MIT (documentation and code); build materials per individual vendor terms.
+Open to roles in propulsion, gas turbine, aerodynamic systems, and thermofluids engineering. Best reached at **andres@oyuela.co** or [LinkedIn](https://linkedin.com/in/afoyuela).
